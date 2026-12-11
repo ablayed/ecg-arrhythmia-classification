@@ -101,4 +101,4 @@ The notebook preserves outputs from a Kaggle run but not a fully pinned environm
 
 ## Portfolio case study
 
-[ECG Arrhythmia Classification — Imbalanced Multi-Model Study](https://ai-portfolio-nine-sigma.vercel.app/projects/ecg-arrhythmia-classification)
+[ECG Arrhythmia Classification — Imbalanced Multi-Model Study](https://ablayedia.me/projects/ecg-arrhythmia-classification)
